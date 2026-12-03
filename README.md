@@ -1,0 +1,45 @@
+**🇬🇧 English** | [🇮🇹 Italiano](README.it.md) | [🇪🇸 Español](README.es.md) | [🇫🇷 Français](README.fr.md) | [🇩🇪 Deutsch](README.de.md)
+
+# ★ Giornalisti
+
+![Giornalisti: interviews in, article drafts out](docs/screenshot-giornalisti-en.png)
+
+Web app, your **local reporter notebook**: record interview audio, dictate live, tap the best lines to make them quotes, summarize into a lede + body, build the full article draft, export TXT. All data stays on your device. Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
+
+## Features
+
+- 🎙️ Stories: interviewee, place, audio recording (MediaRecorder) + live dictation (Web Speech)
+- ❝ Tap-to-quote: tap any sentence to flag it as a pull-quote
+- 📰 One-tap draft: title, lede, body, quotes — copy or export TXT
+- 🔊 Read-aloud (TTS), keywords, full-text search, CSV export
+- 🌐 5 UI languages, zero dependencies, installable, 100% offline
+
+## Quick start
+
+```bash
+git clone https://github.com/xil686344-cpu/BoduareLabs-NEW-Giornalisti.git
+cd BoduareLabs-NEW-Giornalisti
+```
+
+1. Open `index.html` (or `python3 server.py`).
+2. New story: name, interviewee, place — record and dictate, save.
+3. Open the Editor: tap quotes, Summarize, Draft article, export TXT.
+
+## Privacy
+
+Everything stays on your device (localStorage + session audio). Internal docs are in Italian.
+
+## License
+
+**MIT © 2026 BoduareLabs** — full text in [`LICENSE`](LICENSE).
+
+
+
+
+
+
+
+
+
+
+<p align="center">BoduareLabs ©</p>
