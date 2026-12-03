@@ -4,6 +4,8 @@
 
 ![Giornalisti: entrevistas dentro, borradores fuera](docs/screenshot-giornalisti-es.png)
 
+![Demo Giornalisti: graba, dicta, cita, exporta — paso a paso](docs/demo-giornalisti-es.gif)
+
 Web app, tu **cuaderno del reportero local**: graba el audio de las entrevistas, dicta en vivo, toca las mejores frases para convertirlas en citas, resume en entradilla + cuerpo, crea el borrador completo, exporta TXT. Todos los datos quedan en tu dispositivo. Funciona en **Mac, PC, iOS y Android**. ★ BoduareLabs ©.
 
 ## Funciones
