@@ -4,6 +4,8 @@
 
 ![Giornalisti: interviste dentro, bozze di articoli fuori](docs/screenshot-giornalisti-it.png)
 
+![Demo Giornalisti: registra, detta, virgoletta, esporta — passo passo](docs/demo-giornalisti-it.gif)
+
 Web app, il tuo **quaderno del reporter locale**: registra l'audio delle interviste, detta dal vivo, tocca le frasi migliori per farle diventare virgolettati, riassumi in attacco + corpo, costruisci la bozza completa, esporta TXT. Tutti i dati restano sul tuo dispositivo. Gira su **Mac, PC, iOS e Android**. ★ BoduareLabs ©.
 
 ## Funzioni
