@@ -4,6 +4,8 @@
 
 ![Giornalisti : interviews dedans, brouillons dehors](docs/screenshot-giornalisti-fr.png)
 
+![Démo Giornalisti : enregistrez, dictez, citez, exportez — pas à pas](docs/demo-giornalisti-fr.gif)
+
 Web app, votre **carnet du reporter local** : enregistrez l'audio des interviews, dictez en direct, touchez les meilleures phrases pour en faire des citations, résumez en attaque + corps, construisez le brouillon complet, exportez en TXT. Toutes les données restent sur votre appareil. Fonctionne sur **Mac, PC, iOS et Android**. ★ BoduareLabs ©.
 
 ## Fonctionnalités
