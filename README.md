@@ -4,6 +4,8 @@
 
 ![Giornalisti: interviews in, article drafts out](docs/screenshot-giornalisti-en.png)
 
+![Giornalisti demo: record, dictate, quote, export — step by step](docs/demo-giornalisti-en.gif)
+
 Web app, your **local reporter notebook**: record interview audio, dictate live, tap the best lines to make them quotes, summarize into a lede + body, build the full article draft, export TXT. All data stays on your device. Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
 
 ## Features
